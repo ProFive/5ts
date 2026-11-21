@@ -9,7 +9,7 @@
 
 1. **Do not redesign** any page, change CSS/classes, layouts, HTML element hierarchy, assets, animations, responsive behavior, navigation links, or JavaScript logic.
 2. **Do not migrate hosting**: keep GitHub Pages, current repository, deployment workflow, `CNAME`, custom domain, and DNS at P.A Việt Nam.
-3. **Do not modify** `family.5ts.io.vn`, GrowthInvesting, other websites, APIs, or subdomains.
+3. **Do not modify** `nestmi.5ts.io.vn`, GrowthInvesting, other websites, APIs, or subdomains.
 4. Update **visible strings and text-only HTML metadata** on existing VI and EN pages. Preserve tags and attributes other than `title`, `description`, and social title/description text where already present. Do not add new sections/components, forms, libraries, routes, or build tools.
 5. Preserve existing email, phone, legal name, product links, and location unless separately verified/authorized.
 6. Keep claims realistic: AI **assists** discovery, coding, review, testing, and automation; do not claim autonomous delivery, guaranteed timelines, ISO certification, client counts, quantified productivity gains, or deployed AI Software Factory that has not been validated.
@@ -66,7 +66,7 @@ Below, **Current anchor** helps locate the corresponding element. Replace text o
 | Projects heading line 2 | `Giá trị thiết thực.` | `Giải pháp thiết thực.` |
 | Projects intro | `Khám phá các sản phẩm số...` | `Khám phá những sản phẩm 5Tech xây dựng cho quản lý gia đình và hỗ trợ quyết định tài chính.` |
 | GrowthInvesting body | `Nền tảng công nghệ giúp nhà đầu tư...` | `Nền tảng hỗ trợ theo dõi tín hiệu thị trường và lập kế hoạch đầu tư cá nhân.` |
-| FamilyNestPro body | `Ứng dụng giúp gia đình phối hợp...` | `Ứng dụng quản lý gia đình với năm cuốn sổ dùng chung và định hướng trợ lý Nestmi AI, đã phát hành trên iOS và Android.` |
+| Nestmi body | `Ứng dụng giúp gia đình phối hợp...` | `Ứng dụng quản lý gia đình với năm cuốn sổ dùng chung và định hướng trợ lý Nestmi AI, đã phát hành trên iOS và Android.` |
 | About heading line 1 | `Cùng làm.` | `Cùng hợp tác.` |
 | About heading line 2 | `Cùng tạo khác biệt.` | `Cùng tạo giá trị.` |
 | About paragraph 1 | `5Tech là đội ngũ lập trình viên...` | `5Tech Solutions là studio phát triển sản phẩm số tại Việt Nam, tập trung vào ứng dụng di động, backend và giải pháp AI có tính ứng dụng.` |
@@ -122,7 +122,7 @@ Below, **Current anchor** helps locate the corresponding element. Replace text o
 | Projects heading line 2 | `Practical value.` | `Practical solutions.` |
 | Projects intro | `Explore digital products built for...` | `Explore products we've built for family coordination and personal financial decision support.` |
 | GrowthInvesting body | `A technology platform that helps...` | `A platform supporting market signal tracking and personal investment planning.` |
-| FamilyNestPro body | `An app that keeps medication reminders...` | `A family management app with five shared notebooks and a roadmap for Nestmi AI, released on iOS and Android.` |
+| Nestmi body | `An app that keeps medication reminders...` | `A family management app with five shared notebooks and a roadmap for Nestmi AI, released on iOS and Android.` |
 | About heading line 1 | `Work together.` | `Build together.` |
 | About heading line 2 | `Make a difference.` | `Create real value.` |
 | About paragraph 1 | `5Tech is a team of creative developers...` | `5Tech Solutions is a Vietnam-based digital product studio focused on mobile apps, backend engineering and practical AI solutions.` |
@@ -160,7 +160,7 @@ Below, **Current anchor** helps locate the corresponding element. Replace text o
 - [ ] Existing HTML structure, visual design, navigation and behavior are unchanged.
 - [ ] No fabricated customer outcomes, certifications, or AI automation claims.
 - [ ] GitHub Pages, CNAME and P.A Việt Nam DNS are untouched.
-- [ ] No changes to `family.5ts.io.vn` or other subdomains.
+- [ ] No changes to `nestmi.5ts.io.vn` or other subdomains.
 - [ ] Existing build checks pass and `git diff` contains content/metadata-only changes.
 
 ## 6. Ready-to-use implementation prompt

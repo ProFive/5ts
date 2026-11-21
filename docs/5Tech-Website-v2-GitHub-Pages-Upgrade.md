@@ -18,7 +18,7 @@ Your mission is to upgrade the **existing website in-place**, not replace its ho
 **Non-negotiable constraints**
 
 1. Keep **https://5ts.io.vn/** live on **GitHub Pages**. Do **not** migrate to Vercel, Cloudflare Pages, Netlify or any paid platform.
-2. Keep DNS at **P.A Việt Nam**. Do not change nameservers, A/AAAA/CNAME/MX/TXT records or the `family.5ts.io.vn` configuration.
+2. Keep DNS at **P.A Việt Nam**. Do not change nameservers, A/AAAA/CNAME/MX/TXT records or the `nestmi.5ts.io.vn` configuration.
 3. Do not break the existing custom domain, HTTPS, deployment source or existing Vietnamese/English URLs. Preserve the `CNAME` custom-domain setup **as appropriate for the actual GitHub Pages deployment method**.
 4. Start by inspecting the codebase; **reuse the current stack** (static HTML/CSS/JS, Astro, React/Vite, etc.) when practical. Avoid a framework rewrite for cosmetic purposes.
 5. No backend server, SSR or serverless function is assumed to exist on GitHub Pages. All production output must be static.
@@ -42,14 +42,14 @@ Public site checked on 2026-11-03: https://5ts.io.vn/ . These are visible websit
 | Hero | “Ý tưởng của bạn. Giải pháp của chúng ta.” | Preserve brand warmth; add clear service description and conversion CTA |
 | Services | Mobile Apps, Experience Design, AI & Backend | Expand with AI-assisted MVP and system integration while keeping claims truthful |
 | Technology | Flutter/Mobile, Backend/API, AI/Integration | Organize into capabilities and outcomes, not logo clutter |
-| Portfolio | GrowthInvesting; FamilyNestPro | Give each project a richer, verifiable case-study section |
+| Portfolio | GrowthInvesting; Nestmi | Give each project a richer, verifiable case-study section |
 | About | Vietnam-based creative software team | Strengthen technical credibility, values and working process |
 | Contact | info@5ts.io.vn; +84 935 357 567; HCMC and Quảng Ngãi | Improve copy, structured contact methods, optional no-backend lead form |
 | Visual style | Product-lab concept, illustrative mockups | Keep premium studio character; better hierarchy and distinction between concept art and actual products |
 
 **Existing public links to preserve:**
 - https://5ts.io.vn/
-- https://family.5ts.io.vn/
+- https://nestmi.5ts.io.vn/
 - https://growthinvesting.vn/
 - `mailto:info@5ts.io.vn`
 - Existing `/en/` route, if confirmed in repository
@@ -229,7 +229,7 @@ Tags: `Discovery` · `MVP` · `Iteration`
 - Headline: `Một không gian chung để gia đình phối hợp và chăm sóc nhau.`
 - Description: `FamilyNest Pro hỗ trợ gia đình quản lý các hoạt động thường ngày thông qua mô hình năm sổ tay gia đình và định hướng trợ lý Nestmi AI.`
 - Status: `Ứng dụng đã phát hành trên Android và iOS` (**owner-provided; verify current store links before publishing badges**)
-- CTA: `Khám phá FamilyNest Pro` → https://family.5ts.io.vn/
+- CTA: `Khám phá FamilyNest Pro` → https://nestmi.5ts.io.vn/
 - Notes: Use genuine app imagery; don't claim Nestmi features are live unless verified on current product.
 
 **GrowthInvesting**  
@@ -395,7 +395,7 @@ Also translate the 5 process steps, FAQ entries, project cards, navigation label
 - XML sitemap generated or maintained with canonical URLs only.
 - robots.txt allows production content and references sitemap as appropriate.
 - `Organization` and `WebSite` JSON-LD with **verified** name, URL, logo and contact points. No unsupported structured-data claims.
-- Content on `family.5ts.io.vn` and `growthinvesting.vn` should be linked from project pages; do not duplicate extensive product site content.
+- Content on `nestmi.5ts.io.vn` and `growthinvesting.vn` should be linked from project pages; do not duplicate extensive product site content.
 - Preserve existing URLs or set up a feasible static redirect plan where changed.
 
 **Draft metadata (VI):**
@@ -465,7 +465,7 @@ Agent must identify:
 - Disabling GitHub Pages.
 - Adding Vercel/Cloudflare/Netlify deployment configs.
 - Converting the site to SSR with a required always-on server.
-- Replacing `family.5ts.io.vn` hosting or application setup.
+- Replacing `nestmi.5ts.io.vn` hosting or application setup.
 - Removing existing production analytics, current legal notices or domain configuration without a review.
 
 ---

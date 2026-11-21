@@ -52,7 +52,7 @@ This PR updates the 5Tech Solutions website content and SEO metadata to reflect 
 #### Projects Section
 - **Intro:** Clarified product scope
 - **Growth Investing:** Updated description to highlight market signal tracking and personal planning
-- **FamilyNestPro:** Clarified feature set (five notebooks, Nestmi AI roadmap, iOS/Android release)
+- **Nestmi:** Clarified feature set (five notebooks, Nestmi AI roadmap, iOS/Android release)
 
 #### About Section
 - **Heading line 1:** `Cùng làm.` → `Cùng hợp tác.`
@@ -110,7 +110,7 @@ All equivalent English updates applied with fluent, business-focused language:
 - **Heading line 2:** `Practical value.` → `Practical solutions.`
 - **Intro:** Clarified product scope and outcomes
 - **Growth Investing:** Updated to emphasize market tracking and personal planning
-- **FamilyNestPro:** Refined to highlight shared notebooks, Nestmi AI roadmap, iOS/Android availability
+- **Nestmi:** Refined to highlight shared notebooks, Nestmi AI roadmap, iOS/Android availability
 
 #### About Section
 - **Heading line 1:** `Work together.` → `Build together.`
@@ -140,7 +140,7 @@ All equivalent English updates applied with fluent, business-focused language:
 - [x] No changes to assets, links, or build configuration
 - [x] GitHub Pages hosting and deployment method unchanged
 - [x] Custom domain (`https://5ts.io.vn/`) and DNS at P.A Việt Nam untouched
-- [x] `family.5ts.io.vn` and other subdomains unaffected
+- [x] `nestmi.5ts.io.vn` and other subdomains unaffected
 - [x] No unsupported claims (AI autonomous delivery, productivity metrics, certifications)
 - [x] AI Software Factory accurately described as internal initiative under development
 - [x] Both Vietnamese and English pages are consistent in positioning

@@ -24,7 +24,7 @@ Nguồn đọc ngày 22/10/2026:
 - https://5ts.notion.site/5Tech-Solutions-9908f5b4e3b04421b70061412081b632
 - https://5ts.notion.site/Get-in-touch-dfdab14a132246a283f0f748e29bf303
 
-Thông tin được nguồn xác nhận: đội ngũ lập trình viên/thiết kế tại Việt Nam; Android/iOS; ưu tiên trải nghiệm; slogan “Innovative ideas, trusted partnership”; email cũ trên Notion là ngvannam5@gmail.com; điện thoại +84.935.357.567. Theo yêu cầu của chủ website, email hiển thị và dữ liệu SEO hiện dùng info@5ts.io.vn. Danh mục dự án hiện giới thiệu Growth Investing và FamilyNestPro theo nội dung công khai từ website sản phẩm. Các lời khẳng định “top”, “uy tín”, khách hàng lớn và kết quả định lượng không được đưa vào.
+Thông tin được nguồn xác nhận: đội ngũ lập trình viên/thiết kế tại Việt Nam; Android/iOS; ưu tiên trải nghiệm; slogan “Innovative ideas, trusted partnership”; email cũ trên Notion là ngvannam5@gmail.com; điện thoại +84.935.357.567. Theo yêu cầu của chủ website, email hiển thị và dữ liệu SEO hiện dùng info@5ts.io.vn. Danh mục dự án hiện giới thiệu Growth Investing và Nestmi theo nội dung công khai từ website sản phẩm. Các lời khẳng định “top”, “uy tín”, khách hàng lớn và kết quả định lượng không được đưa vào.
 
 Flutter, AI/backend: định hướng nội dung theo brief của chủ website, chưa được hồ sơ Notion chính xác nhận bằng dự án cụ thể. Không viết thành chứng nhận hoặc thành tích đã kiểm chứng.
 
